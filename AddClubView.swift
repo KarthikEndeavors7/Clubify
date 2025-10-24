@@ -19,7 +19,7 @@ struct AddClubView: View {
                 VStack(alignment: .leading, spacing: 20) {
                     
           
-                    Text("Add Club")
+                    Text("Add a New Club")
                         .font(.largeTitle.bold())
                         .foregroundColor(.primary)
                     
@@ -56,11 +56,11 @@ struct AddClubView: View {
                           
                             presentationMode.wrappedValue.dismiss()
                         }) {
-                            Text("Add Club")
+                            Text("Add a New Club")
                                 .font(.headline)
                                 .frame(maxWidth: .infinity)
                                 .padding()
-                                .background(Color.black)
+                                .background(Color.blue)
                                 .cornerRadius(12)
                                 .foregroundColor(.white)
                         }
